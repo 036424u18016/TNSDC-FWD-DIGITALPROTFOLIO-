@@ -1,0 +1,112 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>R. Lakshmi — Student Portfolio</title>
+  <meta name="description" content="Student portfolio of R. Lakshmi — projects, skills, education and contact." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --accent: #6c63ff;
+      --muted: #6b7280;
+      --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:linear-gradient(180deg,var(--bg),#eef2ff); color:#0f172a}
+    .container{max-width:980px;margin:36px auto;padding:24px}
+    .card{background:var(--card);border-radius:16px;padding:28px;box-shadow:0 6px 24px rgba(16,24,40,0.06);display:flex;gap:28px;align-items:center}
+    .profile{
+      width:180px;flex:0 0 180px;text-align:center
+    }
+    .profile img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:6px solid var(--glass)}
+    .profile h1{font-size:20px;margin:14px 0 4px}
+    .profile p{margin:0;color:var(--muted);font-size:14px}.details{flex:1}
+.topline{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.contact{display:flex;gap:12px;flex-wrap:wrap}
+.chip{background:#f3f4f6;padding:8px 12px;border-radius:999px;font-weight:600;color:#111827;font-size:14px}
+
+.section{margin-top:20px}
+h2{font-size:16px;margin:0 0 12px}
+p.lead{color:var(--muted);line-height:1.5}
+
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card-small{background:#fff;border-radius:12px;padding:14px;box-shadow:0 4px 12px rgba(15,23,42,0.04)}
+ul{margin:0;padding-left:18px}
+a{color:var(--accent);text-decoration:none}
+
+footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+@media (max-width:720px){
+  .card{flex-direction:column;align-items:center}
+  .profile{width:100%;}
+  .details{width:100%}
+  .grid{grid-template-columns:1fr}
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="profile">
+        <!-- Replace "profile.jpg" with your actual profile image file name or URL -->
+        <img src="https://uploads.onecompiler.io/43v5jbh5t/43vu6f3qf/1000045696.jpg" alt="R. Lakshmi — profile photo" />
+        <h1>R. Lakshmi</h1>
+        <p>Student</p>
+      </div><div class="details">
+    <div class="topline">
+      <div>
+        <div class="contact">
+          <div class="chip">Email: <a href="mailto:lakshmi16062005@gmail.com">lakshmi16062005@gmail.com</a></div>
+          <div class="chip">Phone: <a href="tel:+919585721624">+91 95857 21624</a></div>
+        </div>
+        <p style="margin-top:10px;color:var(--muted);font-size:14px">Open to internships and academic projects. Below are highlights of skills, education and sample projects — edit these sections to match your real work.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>About</h2>
+      <p class="lead">Enthusiastic student with a strong interest in technology and hands-on projects. Motivated to learn and contribute to web and software projects. Comfortable working in teams and quick to pick up new tools and concepts.</p>
+    </div>
+
+    <div class="section grid">
+      <div>
+        <h2>Skills</h2>
+        <div class="card-small">
+          <ul>
+            <li>HTML, CSS, JavaScript (basics)</li>
+            <li>Responsive web design</li>
+            <li>Problem solving &amp; teamwork</li>
+          </ul>
+        </div>
+      <div>
+        <h2>Projects (examples)</h2>
+        <div class="card-small">
+          <ul>
+            <li>Portfolio Website — A responsive personal site built with HTML/CSS.</li>
+            <li>To-do App — Simple JavaScript app to manage tasks (practice project).</li>
+            <li>Mini Data Project — Small dataset exploration using spreadsheets.</li>
+          </ul>
+        </div>
+
+        <h2 style="margin-top:14px">Contact</h2>
+        <div class="card-small">
+          <p style="margin:0">Email: <a href="mailto:lakshmi16062005@gmail.com">lakshmi16062005@gmail.com</a><br />Phone: <a href="tel:+919585721624">+91 95857 21624</a></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  Created with ❤️ — replace placeholder text &amp; image with your details. Download or save this file as <strong>index.html</strong> and place your profile photo as <strong>profile.jpg</strong> in the same folder (or update the <code>&lt;img src="..."&gt;</code> to point to a hosted image URL).
+</footer>
+
+  </div>
+</body>
+</html>
